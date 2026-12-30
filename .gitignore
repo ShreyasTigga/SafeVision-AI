@@ -1,3 +1,46 @@
+# ==========================================
+# SafeVision AI - Project-specific exclusions
+# ==========================================
+
+# AI datasets
+/ai-engine/datasets/
+
+# Training outputs and checkpoints
+/ai-engine/runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+*.safetensors
+*.cache
+
+# Downloaded archives
+*.zip
+
+# Incident records and private evidence
+/ai-engine/storage/
+
+# Environment variables
+.env.*
+!.env.example
+
+# PostgreSQL local storage
+postgres_data/
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Next.js frontend
+node_modules/
+.next/
+out/
+coverage/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
